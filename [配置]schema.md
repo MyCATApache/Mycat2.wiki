@@ -1,5 +1,9 @@
 ### schema配置
 
+{库名}.schema.json保存在schemas文件夹
+
+
+
 ###### 库配置
 
 ```json
@@ -111,7 +115,7 @@ targetIndex,dbIndex,tableIndex总是从0开始计算,支持groovy运算生成目
 
 
 
-分片表配置-自定义分片算法
+###### 分片表配置-自定义分片算法
 
 ```
 {
@@ -150,4 +154,6 @@ for (String target : targets) {
     }
 }
 ```
+
+
 
