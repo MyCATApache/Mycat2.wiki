@@ -2,7 +2,7 @@
 
 
 
-#### MOD_HASH
+#### MOD_HASH(HASH)
 
 如果分片值是字符串则先对字符串进行hash转换为数值类型
 
