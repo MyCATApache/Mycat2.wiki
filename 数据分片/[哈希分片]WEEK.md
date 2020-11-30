@@ -17,6 +17,6 @@ create table travelrecord (
  ....
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8 
 dbpartition by xxx(xx) dbpartitions 8
-tbpartition by WEEK) tbpartitions 7;
+tbpartition by WEEK(xx) tbpartitions 7;
 ```
 
