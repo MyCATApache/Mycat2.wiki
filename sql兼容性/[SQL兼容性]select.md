@@ -77,6 +77,6 @@ projectItem被group by的引用的无聚合函数的字段需要使用any_value
 
 支持可下推的关联子查询,不可下推的关联子查询会在执行的时候报错,或者explain能看出 Correlated  字样
 
-groupby,,having,order,limit中的子查询会被上拉优化来实现支持
+groupby,having,order,limit中的子查询会被上拉优化来实现支持
 
 子查询需要带有别名
