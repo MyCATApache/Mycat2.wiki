@@ -1,5 +1,8 @@
 ### replace兼容性
 
+```
+replace into [schema_name.]table(col1,col2,col3) values(value1,value2,value3)
+```
 
 单表
 只会把SQL转发对应节点

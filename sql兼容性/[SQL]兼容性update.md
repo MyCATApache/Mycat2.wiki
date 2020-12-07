@@ -1,6 +1,16 @@
 ### update兼容性
 
 
+
+```sql
+UPDATE [LOW_PRIORITY] [IGNORE] [schema_name.]tbl_name
+SET col_name1={expr1} [, col_name2={expr2}] ...
+[WHERE where_condition]
+```
+
+
+
+
 单表
 只会把SQL转发对应节点
 

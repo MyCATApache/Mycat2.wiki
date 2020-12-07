@@ -2,6 +2,13 @@
 
 
 
+```
+
+DELETE [IGNORE] FROM [schema_name.] tbl_name [WHERE where_condition]
+```
+
+
+
 
 单表
 只会把SQL转发对应节点

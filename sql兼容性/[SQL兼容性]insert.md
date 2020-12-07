@@ -2,6 +2,22 @@
 
 
 
+```sql
+INSERT [INTO] [schema_name.]tbl_name
+[(col_name,...)]
+{VALUES | VALUE} ({expr },...),(...),...
+[ ON DUPLICATE KEY UPDATE
+col_name=expr
+[, col_name=expr] ... ]
+
+INSERT [INTO] [schema_name.]tbl_name
+SET col_name={expr | DEFAULT}, ...
+[ ON DUPLICATE KEY UPDATE
+col_name=expr [, col_name=expr] ... ]
+```
+
+
+
 ###### 检查项
 
 last_insert_id在自增主键的情况下能在报文中正确返回id和在sql中使用last_insert_id()函数可以查询id变量
