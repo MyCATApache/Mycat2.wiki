@@ -23,5 +23,4 @@
 | DATE      | LocalDate                          |
 | SET       | String                             |
 | ENUM      | String                             |
-|  | String |
 
