@@ -25,7 +25,7 @@ Mycat2是Mycat社区开发的一款分布式关系型数据库(中间件)。它�
 - [datasource](https://github.com/MyCATApache/Mycat2/wiki/%5B%E9%85%8D%E7%BD%AE%5Ddatasource)
 - [cluster](https://github.com/MyCATApache/Mycat2/wiki/%5B%E9%85%8D%E7%BD%AE%5Dcluster)
 - [schema](https://github.com/MyCATApache/Mycat2/wiki/%5B%E9%85%8D%E7%BD%AE%5Dschema)
-- [sequence](https://github.com/MyCATApache/Mycat2/wiki/%5B%E9%85%8D%E7%BD%AE%5Dsquence)
+- [sequence](https://github.com/MyCATApache/Mycat2/wiki/%5B%E9%85%8D%E7%BD%AE%5Dsequence)
 - [使用注解更新配置](https://github.com/MyCATApache/Mycat2/wiki/%E6%B3%A8%E8%A7%A3)
 
 
