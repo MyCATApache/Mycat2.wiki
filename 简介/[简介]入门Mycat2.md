@@ -247,7 +247,7 @@ CREATE TABLE db1.`travelrecord` (
   `blob` longblob,
   PRIMARY KEY (`id`),
   KEY `id` (`id`)
-) ENGINE=InnoDB  DEFAULT CHARSET=utf8 dbpartition by hash(id) tbpartition by hash(user_id) tbpartitions 2 dbpartitions 2;
+) ENGINE=InnoDB  DEFAULT CHARSET=utf8 dbpartition by hash(id) tbpartition by hash(id) tbpartitions 2 dbpartitions 2;
 ```
 
 建分片表语句执行操作
